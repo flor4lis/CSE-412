@@ -5,9 +5,9 @@ from google import genai
 from google.genai import types
 
 # ---------- SETTINGS (edit these) ----------
-DB_NAME = "steamdb"
+DB_NAME = "steamDB"
 DB_USER = "postgres"
-DB_PASSWORD = "put password here"   
+DB_PASSWORD = "password"   
 MODEL = "gemini-3.1-flash-lite"
 # The API key is read from the GEMINI_API_KEY environment variable
 # -------------------------------------------
@@ -115,7 +115,7 @@ def Get_Schema(WantedTable: str) -> str:
 def WelcomeMsg():
     print("Welcome User,")
     print("This is the steam agent and you will be able to ask question based on the table and get information that you want")
-    print("Such as reviews, game information, and information about the database itself")
+    print("Such as reviews, game information, and information about the database itself\n")
     print("If you need any help or h please just type help when it prompts for your input and it")
     print("will give additional information.\n")
 
@@ -127,7 +127,7 @@ def helpInfo():
     print("This AI-Agent is used to answer questions about the database and based on the database")
     print("Some questions or prompt you can ask are \"What tables are there?\", \"What is the highest rated game\", \"Compare the highest and lowest rated game\",")
     print("\"Give me a review of 'gamename'\", or \"What is the rating of this game\".")
-    print("\nFor any set up queries please look into the readme file in the Github or the setup guide with this URL: 'guideURL'")
+    print("\nFor any set up queries please look into the readme file in the Github or the setup guide with this URL: 'guideURL'\n")
     return
 
 ##############################Information given to AI agent on how to behave##############################
@@ -155,6 +155,7 @@ def main():
     while True:
         user = input("You: ").strip()
         if user.lower() in ("quit", "exit", "q"):
+            print("Goodbye")
             break
         if not user:
             continue
