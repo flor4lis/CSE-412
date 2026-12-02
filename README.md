@@ -2,7 +2,7 @@
 This project is a terminal based AI agent that uses google gemini api to interact with the user with their request and use the database to
 answer any requests from the users
 
-The full step by step guide is in the repsitory called the final report
+The full step by step guide is in the repository under the Final Report
 # Needed libraries:
 google-genai, psycopg2-binary, and pandas
 To install these just use: pip install google-genai psycopg2-binary pandas
