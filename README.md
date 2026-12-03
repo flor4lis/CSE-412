@@ -22,7 +22,7 @@ google-genai, psycopg2-binary, and pandas
 
 The database dump can be found in this repository as a zip file.
 
-In order to be able to use the dump file you, must first unzip it and follow the directions in the [Final Report](https://docs.google.com/document/d/1gWAifo8IiudkHd8FuHOQW00mQWrYYEYFDwDcDtXOsW4/edit?usp=sharing).
+In order to be able to use the dump file, you must first unzip it and follow the directions in the [Final Report](https://docs.google.com/document/d/1gWAifo8IiudkHd8FuHOQW00mQWrYYEYFDwDcDtXOsW4/edit?usp=sharing).
 
 ## Program
 
