@@ -27,3 +27,5 @@ In order to be able to use the dump file, you must first unzip it and follow the
 ## Program
 
 You can create a clone of the repository and then run the python program with proper credentials along with setting up the API key.
+
+You need to set the API key in the terminal, example: powershell: $env:GEMINI_API_KEY="your-key-here"
