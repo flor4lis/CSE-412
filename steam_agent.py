@@ -127,7 +127,7 @@ def helpInfo():
     print("This AI-Agent is used to answer questions about the database and based on the database")
     print("Some questions or prompt you can ask are \"What tables are there?\", \"What is the highest rated game\", \"Compare the highest and lowest rated game\",")
     print("\"Give me a review of 'gamename'\", or \"What is the rating of this game\".")
-    print("\nFor any set up queries please look into the readme file in the Github or the setup guide with this URL: 'guideURL'\n")
+    print("\nFor any set up queries please look into the readme file in the Github or the setup guide with this URL: 'https://github.com/flor4lis/Steam-AI-Agent/blob/main/CSE%20412%20Final%20Report%20-%20Team%2018.pdf'\n")
     return
 
 ##############################Information given to AI agent on how to behave##############################
